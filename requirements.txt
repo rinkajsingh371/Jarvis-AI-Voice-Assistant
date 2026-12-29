@@ -1,0 +1,10 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+requests
+psutil
+pycaw
+comtypes
+PyAutoGUI
+wikipedia
+python-dotenv
